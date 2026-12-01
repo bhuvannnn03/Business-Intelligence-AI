@@ -270,6 +270,82 @@ h3 { font-size: 27px !important; }
     margin-top: 0 !important;
 }
 
+
+    /* NURTURA INSIGHT — consistent dark navy + teal report controls */
+    [data-testid="stSelectbox"] [data-baseweb="select"] > div {
+        background: linear-gradient(145deg, #14243a 0%, #101d30 100%) !important;
+        border: 1px solid #36516f !important;
+        border-radius: 10px !important;
+        min-height: 44px !important;
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.025) !important;
+    }
+    [data-testid="stSelectbox"] [data-baseweb="select"] *,
+    [data-testid="stSelectbox"] [data-baseweb="select"] input {
+        color: #e8eef8 !important;
+        -webkit-text-fill-color: #e8eef8 !important;
+    }
+    [data-testid="stSelectbox"] [data-baseweb="select"] svg {
+        fill: #65dfbd !important;
+        color: #65dfbd !important;
+    }
+    [data-testid="stSelectbox"] [data-baseweb="select"]:hover > div {
+        border-color: #59cfae !important;
+        background: #172b40 !important;
+    }
+    [data-testid="stSelectbox"] [data-baseweb="select"]:focus-within > div {
+        border-color: #62dfbd !important;
+        box-shadow: 0 0 0 2px rgba(98,223,189,.16) !important;
+    }
+
+    /* Dark dropdown menu and readable options */
+    [data-baseweb="popover"] [role="listbox"],
+    [data-baseweb="menu"] {
+        background: #101d30 !important;
+        border: 1px solid #36516f !important;
+        border-radius: 10px !important;
+        box-shadow: 0 14px 34px rgba(0,0,0,.38) !important;
+    }
+    [data-baseweb="popover"] [role="option"],
+    [data-baseweb="menu"] [role="option"] {
+        background: #101d30 !important;
+        color: #dce7f5 !important;
+    }
+    [data-baseweb="popover"] [role="option"]:hover,
+    [data-baseweb="menu"] [role="option"]:hover {
+        background: #1a3548 !important;
+        color: #ffffff !important;
+    }
+    [data-baseweb="popover"] [role="option"][aria-selected="true"],
+    [data-baseweb="menu"] [role="option"][aria-selected="true"] {
+        background: #17483f !important;
+        color: #83edcd !important;
+        font-weight: 700 !important;
+    }
+
+    /* Business/report name field */
+    [data-testid="stTextInput"] input,
+    [data-testid="stNumberInput"] input {
+        background: #111d2f !important;
+        color: #edf4ff !important;
+        -webkit-text-fill-color: #edf4ff !important;
+        border: 1px solid #36516f !important;
+        border-radius: 10px !important;
+    }
+    [data-testid="stTextInput"] input:focus,
+    [data-testid="stNumberInput"] input:focus {
+        border-color: #62dfbd !important;
+        box-shadow: 0 0 0 2px rgba(98,223,189,.14) !important;
+    }
+    [data-testid="stTextInput"] input::placeholder {
+        color: #8195af !important;
+        -webkit-text-fill-color: #8195af !important;
+    }
+    [data-testid="stSelectbox"] label,
+    [data-testid="stTextInput"] label {
+        color: #c7d5e7 !important;
+        font-weight: 600 !important;
+    }
+
 </style>
     """,
     unsafe_allow_html=True,
